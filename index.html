@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carta Menu</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link href='http://fonts.googleapis.com/css?family=Crete+Round' rel='stylesheet' type='text/css'>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body class="body">
+  <section class="contenido">
+
+    <!-- Encabezado -->
+<header class="d-flex justify-content-between align-items-center px-5 py-3">
+  <!-- Nav izquierda -->
+  <nav class="nav">
+    <a class="nav-link text-black" id="inicio" aria-current="page" href="#inicio" onclick="Seleccionar()">Inicio</a>
+    <a class="nav-link text-black" href="#platos" onclick="Seleccionar()">Platos</a>
+    <a class="nav-link text-black" href="#contacto" onclick="Seleccionar()">Contacto</a>
+  </nav>
+
+  <!-- Nav derecha -->
+  <nav class="nav">
+    <a class="nav-link p-2" href="#"><img src="./assets/img/lupa.ico" alt="" width="24"></a>
+    <a class="nav-link p-2" href="https://www.instagram.com/ondelachilena/"><img src="./assets/img/ig.ico" alt="" width="24"></a>
+    <a class="nav-link p-2" href="#"><img src="./assets/img/wsp.ico" alt="" width="24"></a>
+  </nav>
+</header>
+
+    <!-- logo -->
+<section>
+    <div class="card-logo mb-4">
+  <div class="card-body">
+    <img src="./assets/img/logo.jpg" class="d-block w-100" alt="">
+    <!-- This is some text within a card body. -->
+  </div>
+</div>
+</section>
+
+<!-- cards menu-->
+ <section id="platos">
+<!-- aguadito -->
+  <div class="row row-cols-1 row-cols-md-2 g-4">
+  <div class="col">
+    <div class="card h-100">
+      <img src="./assets/img/aguadito.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Aguadito</h5>
+        <p class="card-text">Pollo, vegetales y papa.<br>Chicken, vegetables, potato.</p>
+      </div>
+    </div>
+  </div> 
+<!-- alitas-->
+<div class="col">
+    <div class="card h-100">
+      <img src="./assets/img/alitas.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Alitas con papas</h5>
+        <p class="card-text">Alitas de pollo con papas fritas. <br>Chicken wins with french fries.</p>
+      </div>
+    </div>
+  </div>
+<!-- cevecu -->
+  <div class="col">
+  <div class="card h-100">
+      <img src="./assets/img/cevecu.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Ceviche ecuatoriano</h5>
+        <p class="card-text">Camarones, tomate, chifles, cancha. <br>Shrimp, plantains, onion and cilantro.</p>
+      </div>
+    </div>
+  </div>
+<!-- cevperu -->
+  <div class="col"> 
+    <div class="card">
+      <img src="./assets/img/cevperu.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Ceviche peruano</h5>
+        <p class="card-text">Pescado blanco, choclo, lechuga, camote, limón. <br> </p>
+      </div>
+    </div>
+  </div> 
+<!-- chanfaina  CARD DE PRUEB PARA MODIFICARLAS DEMAS-->
+<div class="col">
+  <div class="card h-100">
+    <img src="./assets/img/chanfaina.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">
+        Chanfaina</h5>
+      <p class="card-text">Carne y aderezos.<br>Beef and sausages.
+      </p>
+    </div>
+  </div>
+</div> 
+
+<!-- chaulafan -->
+  <div class="col">
+  <div class="card h-100">
+      <img src="./assets/img/chaulafan.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Chaulafan </h5>
+        <p class="card-text">Arroz, camarón, cerdo, pollo, especias.<br>Rice, shrimp, chicken, beer, pork,.</p>
+      </div>
+    </div>
+  </div>
+
+<!-- chicharron -->
+<div class="col">
+  <div class="card h-100">
+      <img src="./assets/img/chicharron.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Chicharron</h5>
+        <p class="card-text">Yuca, papas o mote, cebolla y chicharron. <br>Yuca, french fries or white corn, onion and chicharron.</p>
+      </div>
+    </div>
+  </div> 
+<!-- chorrillana -->
+  <div class="col">
+  <div class="card h-100">
+      <img src="./assets/img/chorrillana.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Chorrillana</h5>
+        <p class="card-text">Papas fritas, churrasco, cebolla y huevo frito. <br>French fries, beef, onion and fried egg.</p>
+      </div>
+    </div>
+  </div>
+<!-- encebollado -->
+  <div class="col">
+  <div class="card h-100">
+      <img src="./assets/img/encebollado.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Encebollado</h5>
+        <p class="card-text">Pescado, chifle, canchita. <br>Fish, plantain, corn seeds.</p>
+      </div>
+    </div>
+  </div>
+<!-- guatita -->
+  <div class="col">
+  <div class="card h-100">
+      <img src="./assets/img/guatita.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Guatitas</h5>
+        <p class="card-text">Panza de res, arroz papas, mani. <br>Beef, plantains, rice and fried egg.</p>
+      </div>
+    </div>
+  </div>
+<!-- huancaina -->
+  <div class="col">
+    <div class="card">
+      <img src="./assets/img/huancaina.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Papa a la huancaina</h5>
+        <p class="card-text">Papa cocida, lechuga, crema.</p>
+      </div>
+    </div>
+  </div>
+<!-- lomo -->
+  <div class="col">
+  <div class="card h-100">
+      <img src="./assets/img/lomo.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Lomo salteado</h5>
+        <p class="card-text">Carne, cebolla, tomate, arroz y papas fritas.</p>
+      </div>
+    </div>
+  </div>
+<!-- mostrito -->
+  <div class="col">
+  <div class="card h-100">
+      <img src="./assets/img/mostrito.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Mostrito</h5>
+        <p class="card-text">Arroz chino, 3 alitas de pollo y papas fritas. <br></p>
+      </div>
+    </div>
+  </div>
+<!-- pescado frito -->
+  <div class="col">
+  <div class="card h-100">
+      <img src="./assets/img/pescadofrito.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Pescado frito</h5>
+        <p class="card-text">Tilapia roja o negra.<br></p>
+      </div>
+    </div>
+  </div>
+<!-- pupusas -->
+  <div class="col">
+  <div class="card h-100">
+      <img src="./assets/img/pupusas.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Pupusas</h5>
+        <p class="card-text">Frijol, frijol y queso, revueltas 3 unidades. <br> Beans, beans and cheese, beans/cheese and sausage.</p>
+      </div>
+    </div>
+  </div>
+<!-- tallarin -->
+  <div class="col">
+  <div class="card h-100">
+      <img src="./assets/img/tallarin.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Tallarin salteado</h5>
+        <p class="card-text">Fideos, carne, cebolla, tomate, camarón, pimentón. <br> </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Salchipapa -->
+  <div class="col">
+  <div class="card h-100">
+      <img src="./assets/img/salchipapa.png" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Salchipapa o Salchipollo</h5>
+        <p class="card-text">Papas fritas con salchichas + 1 soda. <br class="text-center"> o <br>Papas fritas con pollo frito o 3 alitas, hot dog.</p>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Sopa de pollo -->
+  <div class="col">
+  <div class="card h-100">
+      <img src="./assets/img/sopapollo.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Sopa de pollo</h5>
+        <p class="card-text">Arroz, papa, corazón de pollo, molleja, higado. <br></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bandeja paisa -->
+  <div class="col">
+  <div class="card h-100">
+      <img src="./assets/img/bpaisa.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Bandeja paisa</h5>
+        <p class="card-text">Maduro, huevo, aguacate, arroz, frijoles, chorizo. <br></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Carne asada -->
+  <div class="col">
+  <div class="card h-100">
+      <img src="./assets/img/carne-asada.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Carne asada</h5>
+        <p class="card-text">A su gusto. <br></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Chuleta -->
+  <div class="col">
+  <div class="card h-100">
+      <img src="./assets/img/chuleta.jpeg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Chuleta</h5>
+        <p class="card-text">A su gusto. <br></p>
+      </div>
+    </div>
+  </div>
+  <!-- empanadas -->
+        <div class="col">
+  <div class="card h-100">
+      <img src="./assets/img/empanada-frita.jpeg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Empanadas</h5>
+        <p class="card-text">3 empanadas de carne + 1 soda <br></p>
+      </div>
+    </div>
+  </div>
+<!-- Alitas solas -->
+  <div class="col">
+  <div class="card h-100">
+      <img src="./assets/img/chicken-wings.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Alitas / Chicken wins</h5>
+        <p class="card-text">
+          4 alitas / 4 chicken wins<br>
+          8 alitas / 8 chicken wins<br>
+          12 alitas / 12 chicken wins<br>
+          24 alitas / 24 chicken wins<br>
+          50 alitas / 50 chicken wins<br>
+          100 alitas / 100 chicken wins</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- papas fritas -->
+      <div class="col">
+  <div class="card h-100">
+      <img src="./assets/img/pfritas.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Papas fritas/ French fries</h5>
+        <p class="card-text">
+          Mediana<br>
+          Grande</p>
+      </div>
+    </div>
+  </div>
+ </section>
+
+    <!-- footer -->
+      <footer class="w-100 py-4 d-flex justify-content-center">
+  <div class="text-center" id="contacto">
+    <h2>Contacto</h2>
+    <p class="mt-2">Teléfono: 3292379530</p>
+    <p>ondelachilena@gmail.com</p>
+    <p>encuéntranos en: <br><b>64 N Main Street Liberty, NY 12754</b></p>
+    <p>Síguenos en redes sociales...</p>      
+    <a href="#inicio" id="flecha-arriba">
+            <img src="./assets/img/flecha-arriba.ico" alt="">
+        </a>
+  </div>
+</footer>
+</section>
+</body>
+</html>
